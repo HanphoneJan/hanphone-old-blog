@@ -1,7 +1,7 @@
 let atlaspic = [
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/countrynight.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/countrynight.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/countrynight.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/countrynight.jpg',
     title: '乡村夜晚',
     num: 1145
   },
@@ -18,8 +18,8 @@ let atlaspic = [
     num: 1919
   },
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/starlight.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/starlight.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/starlight.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/starlight.jpg',
     title: '星空灯',
     num: 810
   },
@@ -31,33 +31,33 @@ let atlaspic = [
   },
 
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/giftpic.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/giftpic.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/giftpic.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/giftpic.jpg',
     title: '纪念画',
     num: 810
   },
 
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/snowlove.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/snowlove.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/snowlove.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/snowlove.jpg',
     title: '雪地爱心',
     num: 810
   },
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/adultceremony.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/adultceremony.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/adultceremony.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/adultceremony.jpg',
     title: '我的成人礼',
     num: 810
   },
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/girlpic.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/girlpic.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/girlpic.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/girlpic.jpg',
     title: '女孩',
     num: 810
   },
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/bluefactory.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/bluefactory.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/bluefactory.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/bluefactory.jpg',
     title: '蓝色工厂',
     num: 810
   },
@@ -68,8 +68,8 @@ let atlaspic = [
     num: 810
   },
   {
-    href: 'https://www.hanphone.top/material/blog/atlasshow/mouse.jpg',
-    src: 'https://www.hanphone.top/material/blog/atlasshow/mouse.jpg',
+    href: 'https://hanphone.cn/material/blog/atlasshow/mouse.jpg',
+    src: 'https://hanphone.cn/material/blog/atlasshow/mouse.jpg',
     title: '奋起的小鼠',
     num: 810
   }
